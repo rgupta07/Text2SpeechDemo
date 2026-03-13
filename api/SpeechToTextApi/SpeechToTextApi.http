@@ -1,0 +1,6 @@
+@SpeechToTextApi_HostAddress = http://localhost:5041
+
+GET {{SpeechToTextApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
